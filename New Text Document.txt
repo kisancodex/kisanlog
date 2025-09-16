@@ -1,0 +1,21 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore XAMPP configs
+/xampp/
+*.log
+
+# Ignore WordPress core (keep only content + config)
+/public/wp/wp-admin/
+/public/wp/wp-includes/
+/public/wp/*.php
+
+# Keep themes, plugins, uploads
+!/public/wp/wp-content/
+/public/wp/wp-content/cache/
+/public/wp/wp-content/uploads/cache/
+/public/wp/wp-content/debug.log
+
+# Ignore vendor if you use Composer
+/vendor/
